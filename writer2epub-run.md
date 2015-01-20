@@ -46,7 +46,7 @@ For those who have used the original writer2epub
       * and not inside an extra `OEBPS` directory
 
 When `Keep working files` is **not** set
-* this directory is deleted upon compleation
+* this directory is deleted upon completion
 
 ---
 2015-01-20: Mark Johnson, Berlin Germany
