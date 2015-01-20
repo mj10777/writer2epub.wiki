@@ -45,8 +45,19 @@ For those who have used the original writer2epub
    * most `ebooks` write there files in the root directory
       * and not inside an extra `OEBPS` directory
 
+There is now also a `fonts` directory
+* I prefer a specific font to be embedding into the `.epub`
+   * since I often have problems reading many `default` fonts installed
+
+In this sample, a `fonts` directory was in the same directory as the `epub.Base.odt`
+* when the plugin runs and finds a `fonts/` directory
+   * it will copy all found `.ttf` files into `ePubDirectory/fonts`
+* a `font-face` entry is, at the moment hard-coded, into the css file
+   * which has been renamed to `style_epub.css`
+   * this hard-coding will be changed at some time in the future
+
 When `Keep working files` is **not** set
-* this directory is deleted upon completion
+* this `ePubDirectory` is deleted upon completion
 
 ---
 2015-01-20: Mark Johnson, Berlin Germany
