@@ -11,9 +11,16 @@
 ---
 To install the extention
 * you must open the `LibreOffice Extension Manager` from an LibreOffice Application
-   * Press `Add` and search, with the `Open file Dialog`, the downloade `.oxt` file
+   * Press `Add` and search, with the `Open file Dialog`, the downloaded `.oxt` file
 
  ![Open LibreOffice Extension Manager](images/20150120.LibreOffice_Extension_Manager.open.png)
+
+Answer all the question, after which the `LibreOffice Extension Manager` should pop up again
+* looking something like this:
+
+ ![LibreOffice Extension Manager after installment of extention](20150120.LibreOffice_Extension_Manager.compleated.png)
+
+
 
 ---
 2015-01-20: Mark Johnson, Berlin Germany
