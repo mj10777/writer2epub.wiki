@@ -1,8 +1,20 @@
 Welcome to the writer2epub wiki!
 
 ---
-What is a `.oxt` file
-* an `LibreOffice` extension
+* in the `archive` directory there is a archive with the compile library’s of the latest version:
+   * [[`20150120.writer2epub.oxt` - 1.3 MB |https://raw.github.com/mj10777/writer2epub/master/archive/20150120.writer2epub.oxt ]]
+
+```system
+wget https://raw.github.com/mj10777/writer2epub/master/archive/20150120.writer2epub.oxt
+```
+
+---
+<a name="themes"/>
+* `Themes`:
+   * [['General Information about .oxt files (LibreOffice extentions)'|LibreOffice-extentions]]
+ on what:
+* a `.oxt` file is
+   * how it is installed
 
 
 ---
