@@ -9,7 +9,7 @@
 Once installed, you should see 3 new Buttons in the `LibreOffice Writer`
 * in this picture on the top/left side:
    * on the right hand side is the `writer2epub Preferences`
-      * which wassed called pressing the 3rd button 
+      * which was called after pressing the 3rd button 
  ![writer2epub Preferences](images/20150120.writer2epub.preferences.png)
 
 Answer all the question, after which the `LibreOffice Extension Manager` should pop up again
