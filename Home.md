@@ -10,7 +10,7 @@ What is a `.oxt` file
 The following changes have been made to this copy:
 * removed  OEBPS directory
 * html and css formatting, indention 1
-* added fonts directory, with css entry [fonts not copied]
+* added fonts directory, with css entry 
    * when a local `fonts/` directory is found
       * in the directory where the `.odt` file was opened
       * all `fonts/*.ttf` files will be copied
