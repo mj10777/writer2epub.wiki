@@ -12,10 +12,6 @@ wget https://raw.github.com/mj10777/writer2epub/master/archive/20150120.writer2e
 <a name="themes"/>
 * `Themes`:
    * [['General Information about .oxt files (LibreOffice extentions)'|LibreOffice-extentions]]
- on what:
-* a `.oxt` file is
-   * how it is installed
-
 
 ---
 
