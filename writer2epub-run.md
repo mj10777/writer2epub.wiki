@@ -23,7 +23,7 @@ The 1st and 2nd Buttons show the same Dialogue
  ![writer2epub ePub-Meta-Data](images/20150120.writer2epub.meta_data.png)
 
 This information is retained
-* but don't ask mere it is stored
+* but don't ask where it is stored
 
 ---
 When the `OK` button of the 1st Dialog is pressed
