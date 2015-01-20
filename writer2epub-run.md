@@ -1,5 +1,7 @@
 [<-- 'List of Themes'] (Home#themes) 
 
+[<--'General Information about .oxt files (LibreOffice extentions)' ](LibreOffice-extentions)
+
 [--> 'Running writer2epub'] (writer2epub-run)
 
 ---
