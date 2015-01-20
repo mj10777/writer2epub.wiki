@@ -18,7 +18,7 @@ To install the extention
 Answer all the question, after which the `LibreOffice Extension Manager` should pop up again
 * looking something like this:
 
- ![LibreOffice Extension Manager after installment of extention](20150120.LibreOffice_Extension_Manager.compleated.png)
+ ![LibreOffice Extension Manager after installment of extention](images/20150120.LibreOffice_Extension_Manager.compleated.png)
 
 
 
