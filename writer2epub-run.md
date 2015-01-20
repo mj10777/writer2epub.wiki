@@ -34,7 +34,7 @@ When the `OK` button of the 1st Dialog is pressed
 
 ---
 In this sample, `epub.Base.odt` was used
-* the **.epub** will be called `epub.Base.odt`
+* the **.epub** will be called `epub.Base.epub`
 * the **ePubDirectory** will be called `epub.Base_W2E_folder`
    * and will look like this inside:
 
@@ -44,6 +44,9 @@ For those who have used the original writer2epub
 * you will notice that there is no `OEBPS` directory
    * most `ebooks` write there files in the root directory
       * and not inside an extra `OEBPS` directory
+
+When `Keep working files` is **not** set
+* this directory is deleted upon compleation
 
 ---
 2015-01-20: Mark Johnson, Berlin Germany
