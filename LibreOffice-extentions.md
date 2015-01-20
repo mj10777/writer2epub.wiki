@@ -17,8 +17,8 @@ To install the extention
 
  ![Open LibreOffice Extension Manager](images/20150120.LibreOffice_Extension_Manager.open.png)
 
-Answer all the question, after which the `LibreOffice Extension Manager` should pop up again
-* looking something like this:
+Answer all the questions, after which the `LibreOffice Extension Manager` 
+* should pop up again, looking something like this:
 
  ![LibreOffice Extension Manager after installment of extention](images/20150120.LibreOffice_Extension_Manager.compleated.png)
 
