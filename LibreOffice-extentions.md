@@ -24,7 +24,7 @@ Answer all the questions, after which the `LibreOffice Extension Manager`
 
 ---
 Where has the extension been installed?
-* on a `linux` it is installed in the Home directory of the user:
+* on a `linux` system it is installed in the Home directory of the user:
    * since this is a `.zip` file, it has just been unpacked in a specific directory:
 
  ![extension after being installed](images/20150120.writer2epub.config.png)
