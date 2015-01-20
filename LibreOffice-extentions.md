@@ -1,5 +1,5 @@
 [<-- 'List of Themes'] (Home#themes) 
-
+[--> 'Running writer2epub'] (writer2epub-run)
 ---
 
 * a `.oxt` file is `LibreOffice Extention`
@@ -21,11 +21,11 @@ Answer all the question, after which the `LibreOffice Extension Manager` should 
  ![LibreOffice Extension Manager after installment of extention](images/20150120.LibreOffice_Extension_Manager.compleated.png)
 
 ---
-Where has the extention been installed?
+Where has the extension been installed?
 * on a `linux` it is installed in the Home directory of the user:
    * since this is a `.zip` file, it has just been unpacked in a specific directory:
 
- ![extention after being installed](images/20150120.writer2epub.config.png)
+ ![extension after being installed](images/20150120.writer2epub.config.png)
 
 ---
 2015-01-20: Mark Johnson, Berlin Germany
