@@ -12,7 +12,7 @@ wget https://raw.github.com/mj10777/writer2epub/master/archive/20150120.writer2e
 <a name="themes"/>
 * `Themes`:
    * [['General Information about .oxt files (LibreOffice extentions)'|LibreOffice-extentions]]
-   * [['creating a epub with **writer2epub**'|writer2epub-run]]
+   * [creating a epub with **writer2epub] (writer2epub-run)
 
 ---
 
