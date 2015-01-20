@@ -6,18 +6,11 @@
 
 ---
 
-* a `.oxt` file is `LibreOffice Extention`
-   * is a renamed `.zip`
-      * and as such can be unpacked like any `.zip` file
-* it should be installed inside `LibreOffice`
-   * with the `LibreOffice Extension Manager` 
-
----
-To install the extention
-* you must open the `LibreOffice Extension Manager` from an LibreOffice Application
-   * Press `Add` and search, with the `Open file Dialog`, the downloaded `.oxt` file
-
- ![Open LibreOffice Extension Manager](images/20150120.LibreOffice_Extension_Manager.open.png)
+Once installed, you should see 3 new Buttons in the `LibreOffice Writer`
+* in this picture on the top/left side:
+   * on the right hand side is the `writer2epub Preferences`
+      * which wassed called pressing the 3rd button 
+ ![writer2epub Preferences](images/20150120.writer2epub.preferences.png)
 
 Answer all the question, after which the `LibreOffice Extension Manager` should pop up again
 * looking something like this:
