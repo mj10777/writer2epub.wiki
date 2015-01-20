@@ -1,5 +1,7 @@
 [<-- 'List of Themes'] (Home#themes) 
+
 [--> 'Running writer2epub'] (writer2epub-run)
+
 ---
 
 * a `.oxt` file is `LibreOffice Extention`
@@ -26,6 +28,10 @@ Where has the extension been installed?
    * since this is a `.zip` file, it has just been unpacked in a specific directory:
 
  ![extension after being installed](images/20150120.writer2epub.config.png)
+
+---
+
+[--> 'Running writer2epub'] (writer2epub-run)
 
 ---
 2015-01-20: Mark Johnson, Berlin Germany
