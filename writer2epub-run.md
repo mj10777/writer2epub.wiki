@@ -14,7 +14,7 @@ Once installed, you should see 3 new Buttons in the `LibreOffice Writer`
 
 Here I have set the `Keep working files`, to create an Image needed later
 * which is the ePubDirectory that will be created when the plugin runs
-   * when finished, the files of this directory will collected in to a `.zip` file
+   * when finished, the files of this directory will be collected in to a `.zip` file
       * which will have the `.epub` extension
 
 ---
